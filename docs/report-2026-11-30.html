@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>血管型失智症每日研究報告 2026年11月30日</title>
+<meta name="description" content="2026年11月30日 血管型失智症與腦血管認知障礙最新研究文獻摘要">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f1e8;--surface:#fffaf2;--line:#d8c5ab;--text:#2b2118;
+  --muted:#766453;--accent:#8c4f2b;--accent-soft:#ead2bf;
+  --card-bg:color-mix(in srgb,var(--surface) 92%,white);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",Arial,sans-serif;
+  background:radial-gradient(circle at top,#fff6ea 0,var(--bg) 55%,#ead8c6 100%);
+  color:var(--text);line-height:1.7;min-height:100vh;
+}
+.wrap{max-width:900px;margin:0 auto;padding:24px 20px 60px}
+header{text-align:center;padding:40px 0 32px;animation:fadeDown .6s ease-out both}
+header h1{font-size:1.65rem;font-weight:700;color:var(--accent);margin-bottom:4px}
+header .subtitle{font-size:.95rem;color:var(--muted)}
+header .date{font-size:1.25rem;font-weight:700;margin-top:6px;color:var(--text)}
+.summary-bar{
+  background:var(--card-bg);border:1px solid var(--line);border-radius:16px;
+  padding:20px 24px;margin:20px 0 28px;font-size:.95rem;color:var(--muted);
+  animation:fadeUp .5s .15s ease-out both;
+  box-shadow:0 8px 30px rgba(61,36,15,.04);
+}
+.summary-bar strong{color:var(--accent)}
+.stats-row{
+  display:flex;gap:12px;margin:20px 0 28px;flex-wrap:wrap;
+  animation:fadeUp .5s .2s ease-out both;
+}
+.stat-card{
+  flex:1;min-width:120px;background:var(--card-bg);border:1px solid var(--line);
+  border-radius:14px;padding:16px 18px;text-align:center;
+  box-shadow:0 4px 16px rgba(61,36,15,.03);
+}
+.stat-card .num{font-size:1.6rem;font-weight:700;color:var(--accent)}
+.stat-card .label{font-size:.78rem;color:var(--muted);margin-top:2px}
+.section-title{
+  font-size:1.15rem;font-weight:700;color:var(--accent);margin:32px 0 16px;
+  padding-left:14px;border-left:3px solid var(--accent);
+}
+.card{
+  background:var(--card-bg);border:1px solid var(--line);border-radius:24px;
+  padding:24px 26px;margin-bottom:20px;
+  box-shadow:0 8px 30px rgba(61,36,15,.04);
+  animation:fadeUp .45s ease-out both;
+  transition:box-shadow .25s,transform .25s;
+}
+.card:hover{box-shadow:0 12px 40px rgba(61,36,15,.08);transform:translateY(-2px)}
+.card.featured{border-left:3px solid var(--accent)}
+.card-header{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.rank-badge{
+  background:var(--accent);color:#fff;font-size:.72rem;font-weight:700;
+  padding:3px 10px;border-radius:20px;letter-spacing:.5px;
+}
+.emoji{font-size:1.1rem}
+.utility-badge{
+  font-size:.68rem;font-weight:600;color:#fff;padding:3px 10px;
+  border-radius:20px;margin-left:auto;
+}
+.utility-badge.small{font-size:.62rem;padding:2px 8px}
+.card-title{font-size:1.05rem;font-weight:700;line-height:1.5;margin-bottom:4px}
+.card-title-en{font-size:.82rem;color:var(--muted);font-style:italic;margin-bottom:6px}
+.card-journal{font-size:.78rem;color:var(--accent);font-weight:500;margin-bottom:8px}
+.card-summary{font-size:.9rem;line-height:1.7;margin-bottom:12px;color:var(--text)}
+.pico-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;margin-bottom:12px;
+}
+.pico-item{display:flex;align-items:flex-start;gap:8px}
+.pico-label{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;flex-shrink:0;
+}
+.pico-text{font-size:.82rem;color:var(--muted);line-height:1.5}
+.utility-reason{font-size:.82rem;color:var(--muted);margin-bottom:10px}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{
+  font-size:.7rem;background:var(--accent-soft);color:var(--accent);
+  padding:3px 10px;border-radius:20px;font-weight:500;
+}
+.card-link{
+  display:inline-block;font-size:.82rem;color:var(--accent);text-decoration:none;
+  font-weight:500;transition:color .2s;
+}
+.card-link:hover{color:var(--text)}
+.topic-section{
+  background:var(--card-bg);border:1px solid var(--line);border-radius:20px;
+  padding:24px 26px;margin:20px 0;
+  box-shadow:0 6px 24px rgba(61,36,15,.03);
+  animation:fadeUp .5s .3s ease-out both;
+}
+.topic-bar-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.topic-name{font-size:.82rem;color:var(--text);min-width:120px;text-align:right}
+.topic-bar-track{flex:1;height:10px;background:var(--surface);border-radius:6px;border:1px solid var(--line);overflow:hidden}
+.topic-bar-fill{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--accent),#c47a4a);transition:width .8s ease-out}
+.topic-count{font-size:.78rem;color:var(--muted);min-width:24px;text-align:center}
+.keywords-section{margin:20px 0;animation:fadeUp .5s .35s ease-out both}
+.keyword-chip{
+  display:inline-block;font-size:.75rem;background:var(--surface);
+  border:1px solid var(--line);color:var(--muted);padding:4px 12px;
+  border-radius:16px;margin:4px 4px 4px 0;
+}
+.footer{
+  text-align:center;margin-top:48px;padding:32px 20px;
+  border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;
+  animation:fadeUp .5s .4s ease-out both;
+}
+.footer a{color:var(--accent);text-decoration:none;font-weight:500}
+.footer a:hover{text-decoration:underline}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;margin:16px 0}
+.footer-links a{font-size:.85rem}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){
+  .wrap{padding:16px 12px 40px}
+  header h1{font-size:1.3rem}
+  .pico-grid{grid-template-columns:1fr}
+  .card{padding:18px 16px;border-radius:18px}
+  .topic-name{min-width:80px;font-size:.75rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🧠 血管型失智症每日研究報告</h1>
+    <p class="subtitle">Vascular Dementia Daily Research Report</p>
+    <p class="date">2026年11月30日</p>
+  </header>
+
+  <div class="summary-bar">
+    <strong>📋 今日總覽：</strong> 今日論文聚焦於血管型認知障礙的精準診斷鑑別（多模態生物標記與 AI 影像）、發病機制探索（神經炎症、代謝風險、感染因子）以及創新治療策略（奈米技術、中藥成分、藥物組合），呈現從表型分型轉向機制導向精準醫療的趨勢。
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card"><div class="num">23</div><div class="label">篇論文</div></div>
+    <div class="stat-card"><div class="num">8</div><div class="label">精選重點</div></div>
+    <div class="stat-card"><div class="num">10</div><div class="label">關鍵字</div></div>
+    <div class="stat-card"><div class="num">15</div><div class="label">研究主題</div></div>
+  </div>
+
+  <div class="section-title">🏆 精選重點論文</div>
+    <div class="card featured" style="animation-delay:0.08s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 1</span>
+        <span class="emoji">🎯</span>
+        <span class="utility-badge" style="background:#5a7a3a">高實用性</span>
+      </div>
+      <h3 class="card-title">整合血漿 pTau217、白質高訊號與海馬體積作為高腦血管疾病負荷亞洲族群認知衰退的最佳預後標記</h3>
+      <p class="card-title-en">Integrating Plasma Brain-Derived pTau217, White Matter Hyperintensity and Hippocampal Volumes as Optimized Prognostic Markers for Cognitive Decline in an Asian Cohort with High Cerebrovascular Disease Burden</p>
+      <p class="card-journal">Preprint (doi: 10.64898/2026.11.23.26368742)</p>
+      <p class="card-summary">在腦血管疾病負荷高的亞洲族群中，證實結合血漿 pTau217、WMH 體積與海馬萎縮的多模態模型，能最佳化預測認知衰退，強調混合病理下血基標記的臨床轉譯價值。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">高腦血管疾病負荷的亞洲族群（認知正常至失智連續體）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">多模態生物標記面板（血漿 pTau217 + MRI WMH 體積 + 海馬體積）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">單一標記（單獨 pTau217、WMH 或海馬體積）或傳統臨床模型</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">長期追蹤認知衰退預測準確度（AUC、C-index）</span></div>
+      </div>
+      <p class="utility-reason">💡 提供亞洲族群專屬的混合型失智症分層預後工具，直接指導臨床早期診斷與風險分層決策。</p>
+      <div class="card-tags"><span class="tag">血管型失智症</span><span class="tag">混合型失智症</span><span class="tag">生物標記</span><span class="tag">神經影像</span><span class="tag">腦小血管疾病</span></div>
+      <a class="card-link" href="https://doi.org/10.64898/2026.11.23.26368742" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.16s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 2</span>
+        <span class="emoji">📊</span>
+        <span class="utility-badge" style="background:#5a7a3a">高實用性</span>
+      </div>
+      <h3 class="card-title">阿茲海默症、血管型失智症與混合型失智症的多變量診斷模型：系統性回顧</h3>
+      <p class="card-title-en">Multivariable Diagnostic Models for Differentiating Alzheimer's Disease, Vascular Dementia, and Mixed Dementia: A Systematic Review</p>
+      <p class="card-journal">J Clin Med</p>
+      <p class="card-summary">系統性回顧總結現有多變量模型（臨床、影像、流體標記），發現整合多模態數據的模型在鑑別 AD、VaD 與混合型失智症上顯著優於單一指標，但外部驗證不足。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">疑似失智症成人（臨床隊列、記憶門診）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">多變量診斷模型（含 MRI、PET、血液/CSF 標記、臨床量表）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">單一生物標記、臨床診斷標準（NINDS-AIREN, NIA-AA）</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">診斷準確度（敏感度、特異度、AUC）、校準度、臨床效用</span></div>
+      </div>
+      <p class="utility-reason">💡 為臨床建構鑑別性診斷決策支援系統提供最佳證據總結，指引未來模型開發與驗證方向。</p>
+      <div class="card-tags"><span class="tag">血管型失智症</span><span class="tag">混合型失智症</span><span class="tag">診斷標準</span><span class="tag">生物標記</span><span class="tag">神經影像</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43090975/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.24s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 3</span>
+        <span class="emoji">🧠</span>
+        <span class="utility-badge" style="background:#5a7a3a">高實用性</span>
+      </div>
+      <h3 class="card-title">血管型認知障礙與失智症的先進神經影像：生物標記、指引與臨床影響</h3>
+      <p class="card-title-en">Advanced neuroimaging of vascular cognitive impairment and dementia: biomarkers, guidelines, and clinical impact</p>
+      <p class="card-journal">Br J Radiol</p>
+      <p class="card-summary">綜述擴散 MRI、灌注、ASL、fMRI 等先進影像技術在 VCID 中的生物標記應用現況，梳理國際指引建議並討論其改變臨床決策路徑的潛力。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">血管型認知障礙/失智症患者或高風險族群</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">先進神經影像序列（dMRI, ASL, 7T MRI, PET）與量化分析</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統結構 MRI（Fazekas 視覺評分）、臨床量表</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">病理負荷量化、認知預後預測、治療反應監測、指引推薦等級</span></div>
+      </div>
+      <p class="utility-reason">💡 為放射科醫師與神經內科醫師提供影像協定標準化與結果解讀的權威參考，促進影像生物標記臨床落地。</p>
+      <div class="card-tags"><span class="tag">腦血管認知障礙</span><span class="tag">腦小血管疾病</span><span class="tag">神經影像</span><span class="tag">生物標記</span><span class="tag">診斷標準</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/42568133/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.32s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 4</span>
+        <span class="emoji">💊</span>
+        <span class="utility-badge" style="background:#5a7a3a">高實用性</span>
+      </div>
+      <h3 class="card-title">針對二級預防中風與中風後認知障礙之西樂葆合標準化銀杏葉複方療法的共識建議</h3>
+      <p class="card-title-en">Consensus-based recommendations on cilostazol and standardized Ginkgo biloba combination therapy for secondary stroke prevention and post-stroke cognitive impairment (PSCI) management</p>
+      <p class="card-journal">J Cerebrovasc Endovasc Neurosurg</p>
+      <p class="card-summary">多學科專家共識建議西樂葆合標準化銀杏葉提取物作為缺血性中風二級預防及 PSCI 管理的治療選項，提供劑量、療程與安全性監測具體指引。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">缺血性中風倖存者（高 PSCI 風險或已合併認知障礙）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">西樂葆 100mg bid + 標準化銀杏葉提取物 (EGb 761) 120-240mg/day</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">單一抗血小板療法、安慰劑、單用銀杏葉</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">復發性中風率、認知功能變化（MoCA/MMSE）、不良事件（出血、頭痛）</span></div>
+      </div>
+      <p class="utility-reason">💡 提供可即刻應用於門診與病房的具體藥物組合方案，填補 PSCI 藥物治療指引空白。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span><span class="tag">藥物治療</span><span class="tag">預防策略</span><span class="tag">腦血管認知障礙</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43046669/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.4s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 5</span>
+        <span class="emoji">🔬</span>
+        <span class="utility-badge" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">慢性中風後認知障礙：小膠質細胞自噬、PI3K/Akt/mTOR 訊號與持續性神經發炎</h3>
+      <p class="card-title-en">Chronic Post-Stroke Cognitive Impairment: Microglial Autophagy, PI3K/Akt/mTOR Signaling, and Persistent Neuroinflammation</p>
+      <p class="card-journal">Mol Neurobiol</p>
+      <p class="card-summary">深度解析慢性 PSCI 中小膠質細胞自噬缺陷透過 PI3K/Akt/mTOR 路徑驅動持續神經發炎與突觸損失的機制，並驗證調控自噬可逆轉認知缺陷。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">慢性期中風小鼠模型（BCCAO/R）與 PSCI 患者邊緣組織</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">小膠質細胞特異性自噬調控（基因/藥物誘導自噬）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">野生型/假手術組、載體對照、自噬抑制劑</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">認知行為測試、神經發炎標記（IL-1β, TNF-α）、突觸蛋白、白質完整性</span></div>
+      </div>
+      <p class="utility-reason">💡 釐清慢性 PSCI 獨特的神經免疫機制，為未來開發疾病修飾療法（如自噬調節劑）奠定靶點基礎。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span><span class="tag">神經發炎</span><span class="tag">腦血管認知障礙</span><span class="tag">生物標記</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43055812/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.48s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 6</span>
+        <span class="emoji">🚀</span>
+        <span class="utility-badge" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">針對血管型失智症之自我推進一氧化氮釋出奈米筏的非藥物改善策略</h3>
+      <p class="card-title-en">Self-Propelling Nitric Oxide-Releasing Nanoraft for Nonpharmaceutical Amelioration of Vascular Dementia</p>
+      <p class="card-journal">Adv Mater</p>
+      <p class="card-summary">開發可自主導航至腦缺血區域並持續釋放 NO 的奈米筏，在 VaD 小鼠模型中證實能改善腦血流、減輕白質損傷與認知缺失，展現非藥物物理治療新範式。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">雙側頸總動脈閉塞/再灌注 (BCCAO/R) VaD 小鼠模型</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">靜脈注射自我推進 NO 釋出奈米筏</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">生理食鹽水、空白奈米筏、自由 NO 供體</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">腦血流灌注 (MRI)、白質超微結構、海馬神經元存活、莫里斯水迷宮認知表現</span></div>
+      </div>
+      <p class="utility-reason">💡 代表奈米醫學在腦血管認知障礙治療的突破性轉譯研究，雖屬临床前階段，但提供針對性血管內皮修復的新策略。</p>
+      <div class="card-tags"><span class="tag">血管型失智症</span><span class="tag">藥物治療</span><span class="tag">神經影像</span><span class="tag">預防策略</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43104608/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.56s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 7</span>
+        <span class="emoji">📋</span>
+        <span class="utility-badge" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">ORCHARD-Stroke 研究協定：感染、全身發炎與中風後失智症的多模態隊列研究</h3>
+      <p class="card-title-en">Development and analysis protocol for ORCHARD-Stroke: a multimodal cohort study of infection, systemic inflammation and poststroke dementia</p>
+      <p class="card-journal">BMJ Open</p>
+      <p class="card-summary">描述大型前瞻性隊列（ORCHARD-Stroke）設計，整合感染暴露、全身發炎組學、腦影像與認知追蹤，旨在解析感染驅動中風後失智症的因果路徑與可修飾靶點。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">急性缺血性中風患者（入組後長期追蹤）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">多模態表型分析（血清/血漿組學、MRI、認知電池、感染紀錄）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">內部風險分層比較（高/低發炎負荷、感染頻率）</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">中風後失智症發生率、認知軌跡、WMH 進展、發炎生物標記動態</span></div>
+      </div>
+      <p class="utility-reason">💡 研究協定本身不直接產出臨床結論，但設計嚴謹的大型隊列將產出高等級證據，指導未來「抗發炎預防失智」的臨床試驗設計。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span><span class="tag">神經發炎</span><span class="tag">腦血管認知障礙</span><span class="tag">預防策略</span><span class="tag">生物標記</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43085984/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card featured" style="animation-delay:0.64s">
+      <div class="card-header">
+        <span class="rank-badge">TOP 8</span>
+        <span class="emoji">🦠</span>
+        <span class="utility-badge" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">血清 HSV-1 IgM 抗體陽性與急性缺血性中風後認知障礙風險增加相關：前瞻性隊列研究</h3>
+      <p class="card-title-en">Positive serum Herpes simplex virus type 1 IgM antibodies are associated with increased risk of post-stroke cognitive impairment after acute ischemic stroke: a prospective single-center cohort study</p>
+      <p class="card-journal">Expert Rev Mol Diagn</p>
+      <p class="card-summary">前瞻性驗證急性缺血性中風患者入院 HSV-1 IgM 陽性獨立預測 3-6 個月後 PSCI 發生，提示病毒再活化參與中風後認知惡化機制。</p>
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">急性缺血性中風住院患者（單中心，排除腦炎）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">入院血清 HSV-1 IgM/IgG 檢測</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">HSV-1 IgM 陰性組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">3-6 個月 MoCA &lt; 26 發生率（調整年齡、教育、中風嚴重度、WMH 後）</span></div>
+      </div>
+      <p class="utility-reason">💡 提供低成本、易取得的感染標記物作為 PSCI 早期風險分層參考，並啟發抗病毒/免疫調節預防策略的假設。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span><span class="tag">生物標記</span><span class="tag">預防策略</span><span class="tag">腦血管認知障礙</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43069665/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+  <div class="section-title">📄 所有論文</div>
+    <div class="card" style="animation-delay:0.04s">
+      <div class="card-header">
+        <span class="emoji">🧪</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">血漿同型半胱胺酸濃度與中風後認知障礙的關聯：兩獨立隊列 564 例合併分析</h3>
+      <p class="card-title-en">Association between plasma homocysteine levels and post-stroke cognitive impairment: a pooled analysis of 564 patients from two independent cohorts</p>
+      <p class="card-journal">Front Nutr</p>
+      <p class="card-summary">合併分析確認高同型半胱胺酸為 PSCI 獨立風險因子，支持同型半胱胺酸降低療法（B 群維生素）作為預防策略的潛力。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span><span class="tag">生物標記</span><span class="tag">預防策略</span><span class="tag">營養與飲食</span></div>
+      
+    </div>
+
+    <div class="card" style="animation-delay:0.08s">
+      <div class="card-header">
+        <span class="emoji">📈</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">累積 TyG 指數暴露與腦小血管疾病的相關性</h3>
+      <p class="card-title-en">Correlation Between Cumulative Triglyceride-Glucose Index Exposure and Cerebral Small Vessel Disease</p>
+      <p class="card-journal">Int J Endocrinol</p>
+      <p class="card-summary">長期胰島素阻抗負荷（累積 TyG 指數）與 CSVD 影像標記嚴重度呈劑量反應關聯，強調代謝風險早期控制的重要性。</p>
+      <div class="card-tags"><span class="tag">腦小血管疾病</span><span class="tag">心血管風險</span><span class="tag">糖尿病</span><span class="tag">生物標記</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43075276/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.12s">
+      <div class="card-header">
+        <span class="emoji">🏃</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">心肺適能相關的區域性白質病變體積差異對健康老人認知的影響</h3>
+      <p class="card-title-en">Influence of regional white matter lesion volume differences related to cardiorespiratory fitness on cognition in healthy older adults</p>
+      <p class="card-journal">Geroscience</p>
+      <p class="card-summary">較高心肺適能可緩解特定區域（如額葉）白質病變對執行功能的負面影響，支持運動處方作為 CSVD 認知保護策略。</p>
+      <div class="card-tags"><span class="tag">腦白質病變</span><span class="tag">運動與復健</span><span class="tag">腦小血管疾病</span><span class="tag">預防策略</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43069397/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.16s">
+      <div class="card-header">
+        <span class="emoji">🔥</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">全身發炎標記物與總腦小血管疾病負荷的關聯</h3>
+      <p class="card-title-en">Systemic Inflammatory Markers in Relation to Total Cerebral Small Vessel Disease Burden</p>
+      <p class="card-journal">Brain Sci</p>
+      <p class="card-summary">系統性發炎指標（NLR, CRP, IL-6）與 CSVD 總負荷評分正相關，支持發炎假說在 CSVD 發病機制中的核心角色。</p>
+      <div class="card-tags"><span class="tag">腦小血管疾病</span><span class="tag">神經發炎</span><span class="tag">生物標記</span><span class="tag">心血管風險</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43088374/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.2s">
+      <div class="card-header">
+        <span class="emoji">💧</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">腦脊髓液動力學與神經血管耦合、認知及憂鬱症狀在腦小血管疾病中的關聯</h3>
+      <p class="card-title-en">Cerebrospinal fluid dynamics associated with neurovascular coupling and cognitive and depressive symptoms in cerebral small vessel disease</p>
+      <p class="card-journal">J Alzheimers Dis</p>
+      <p class="card-summary">CSF 清除功能障礙（DTI-ALPS 指數低）與神經血管耦合受損、認知衰退及憂鬱症狀相關，揭示類淋巴系統在 CSVD 臨床表型中的作用。</p>
+      <div class="card-tags"><span class="tag">腦小血管疾病</span><span class="tag">神經影像</span><span class="tag">憂鬱症</span><span class="tag">腦血管認知障礙</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43055309/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.24s">
+      <div class="card-header">
+        <span class="emoji">⚖️</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">淀粉樣蛋白病理與白質高訊號在臨床連續體不同階段對認知衰退的階段性關聯</h3>
+      <p class="card-title-en">Stage-Dependent Associations of Amyloid Pathology and White Matter Hyperintensities With Cognitive Decline Across the Clinical Continuum</p>
+      <p class="card-journal">Neurology</p>
+      <p class="card-summary">淀粉樣蛋白在早期主導記憶衰退，WMH 在晚期主導整體認知下降；兩者交互作用隨疾病階段動態變化，支持分階段治療策略。</p>
+      <div class="card-tags"><span class="tag">混合型失智症</span><span class="tag">腦白質病變</span><span class="tag">生物標記</span><span class="tag">神經影像</span><span class="tag">阿茲海默症</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43077653/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.28s">
+      <div class="card-header">
+        <span class="emoji">😴</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">基底核擴大腦周血管腔與認知功能的關聯：睡眠品質的間接效應分析</h3>
+      <p class="card-title-en">Sleep Quality and the Association Between Basal Ganglia Enlarged Perivascular Spaces and Cognitive Function in Cerebral Small Vessel Disease: A Cross-Sectional Indirect Effect Analysis</p>
+      <p class="card-journal">Brain Behav</p>
+      <p class="card-summary">基底核 ePVS 透過影響睡眠品質間接損害 CSVD 患者認知功能，凸顯睡眠干預作為認知保護潛在標的。</p>
+      <div class="card-tags"><span class="tag">腦小血管疾病</span><span class="tag">睡眠</span><span class="tag">神經影像</span><span class="tag">腦血管認知障礙</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43102869/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.32s">
+      <div class="card-header">
+        <span class="emoji">🤖</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">多中心白質病變自動分割與定量的 AI 模型訓練</h3>
+      <p class="card-title-en">Training AI Models for Automatic Segmentation and Quantification of White Matter Lesions Across Multiple Centres</p>
+      <p class="card-journal">Medicina (Kaunas)</p>
+      <p class="card-summary">開發並驗證跨中心泛化能力強的 WMH 自動分割深度學習模型，解決多廠牌 MRI 數據異質性問題，推動 WMH 定量化臨床應用。</p>
+      <div class="card-tags"><span class="tag">腦白質病變</span><span class="tag">神經影像</span><span class="tag">腦小血管疾病</span><span class="tag">生物標記</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43091650/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.36s">
+      <div class="card-header">
+        <span class="emoji">🔬</span>
+        <span class="utility-badge small" style="background:#9f7a2e">中實用性</span>
+      </div>
+      <h3 class="card-title">全面性擴散 MRI 分析揭示白質高訊號下的關鍵微觀結構改變</h3>
+      <p class="card-title-en">Comprehensive diffusion MRI analysis reveals key microstructural alterations underlying white matter hyperintensities</p>
+      <p class="card-journal">Imaging Neurosci (Camb)</p>
+      <p class="card-summary">多模態 dMRI（NODDI, DKI, DTI）證實 WMH 核心與邊緣區存在不同微觀結構損傷模式（軸突損失 vs 去髓鞘化），提升影像病理特異性。</p>
+      <div class="card-tags"><span class="tag">腦白質病變</span><span class="tag">神經影像</span><span class="tag">腦小血管疾病</span><span class="tag">生物標記</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43065705/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.4s">
+      <div class="card-header">
+        <span class="emoji">🌐</span>
+        <span class="utility-badge small" style="background:#766453">低實用性</span>
+      </div>
+      <h3 class="card-title">靜息態功能性 MRI 揭示白質高訊號老人白質網路重組</h3>
+      <p class="card-title-en">Quantitative Resting-State Functional Magnetic Resonance Imaging Reveals White Matter Network Reorganization in Older Adults With White Matter Hyperintensities</p>
+      <p class="card-journal">Preprint (ResearchSquare)</p>
+      <p class="card-summary">WMH 負荷相關的白質功能網路重組（局部效率降低、全域補償性增強）可解釋認知表現異質性，提供功能影像生物標記新視角。</p>
+      <div class="card-tags"><span class="tag">腦白質病變</span><span class="tag">神經影像</span><span class="tag">腦小血管疾病</span><span class="tag">腦血管認知障礙</span></div>
+      <a class="card-link" href="https://doi.org/10.21203/rs.3.rs-11350070/v1" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.44s">
+      <div class="card-header">
+        <span class="emoji">🌿</span>
+        <span class="utility-badge small" style="background:#766453">低實用性</span>
+      </div>
+      <h3 class="card-title">天麻素通過 SIRT1 介導的 eIF2α 去乙醯化與 ER 壓力減輕改善血管型失智症</h3>
+      <p class="card-title-en">Gastrodin mitigates vascular dementia via SIRT1-mediated eIF2α deacetylation and ER stress reduction</p>
+      <p class="card-journal">Chin Med</p>
+      <p class="card-summary">天麻素活化 SIRT1 去乙醯化 eIF2α，減輕內質網壓力與神經元凋亡，在 VaD 模型中改善認知，為中藥單體機制研究提供高品質證據。</p>
+      <div class="card-tags"><span class="tag">血管型失智症</span><span class="tag">藥物治療</span><span class="tag">神經發炎</span><span class="tag">中醫藥</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43104442/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.48s">
+      <div class="card-header">
+        <span class="emoji">🧬</span>
+        <span class="utility-badge small" style="background:#766453">低實用性</span>
+      </div>
+      <h3 class="card-title">血管型失智症的遺傳決定因素：血液代謝物關聯與候選治療靶點優先排序</h3>
+      <p class="card-title-en">Genetic Determinants of Vascular Dementia: Blood Metabolite Associations and Candidate Therapeutic Target Prioritization</p>
+      <p class="card-journal">Genet Epidemiol</p>
+      <p class="card-summary">孟德爾隨機化分析鑑定因果代謝物與潛在藥物靶點（如 PCSK9, ABO），為 VaD 精準藥物開發提供遺傳學支持。</p>
+      <div class="card-tags"><span class="tag">血管型失智症</span><span class="tag">生物標記</span><span class="tag">藥物治療</span><span class="tag">心血管風險</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/42808807/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.52s">
+      <div class="card-header">
+        <span class="emoji">🛡️</span>
+        <span class="utility-badge small" style="background:#766453">低實用性</span>
+      </div>
+      <h3 class="card-title">TRPV1 訊號傳導介導遠端缺血預適應在血管型失智症小鼠模型中的神經保護</h3>
+      <p class="card-title-en">TRPV1 signaling mediates remote ischemic preconditioning-induced neuroprotection in a mouse model of bilateral common carotid artery occlusion/reperfusion-induced vascular dementia</p>
+      <p class="card-journal">Naunyn Schmiedebergs Arch Pharmacol</p>
+      <p class="card-summary">遠端缺血預適應透過 TRPV1 通道激活下游保護路徑改善 VaD 小鼠認知，揭示非侵入性物理預適應的分子機制。</p>
+      <div class="card-tags"><span class="tag">血管型失智症</span><span class="tag">預防策略</span><span class="tag">神經發炎</span><span class="tag">非藥物治療</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43062476/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.56s">
+      <div class="card-header">
+        <span class="emoji">🩸</span>
+        <span class="utility-badge small" style="background:#766453">低實用性</span>
+      </div>
+      <h3 class="card-title">入院血脂指數在急性缺血性中風印尼隊列中對中風後認知障礙的認知領域特徵與診斷極限</h3>
+      <p class="card-title-en">Cognitive domain profile and the diagnostic limits of admission lipid indices in poststroke cognitive impairment: a cross-sectional study of an Indonesian acute ischaemic stroke cohort</p>
+      <p class="card-journal">BMJ Neurol Open</p>
+      <p class="card-summary">入院血脂異常主要關聯執行功能/注意力缺陷，但單一血脂指數診斷 PSCI 準確度有限，需結合多模態評估。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span><span class="tag">生物標記</span><span class="tag">心血管風險</span><span class="tag">神經心理學</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43101099/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+    <div class="card" style="animation-delay:0.6s">
+      <div class="card-header">
+        <span class="emoji">📝</span>
+        <span class="utility-badge small" style="background:#766453">低實用性</span>
+      </div>
+      <h3 class="card-title">關於「恢復期首發急性缺血性中風老年患者中風後認知障礙發生率與危險因素」的更正</h3>
+      <p class="card-title-en">Corrigendum to &quot;Incidence and risk factors of post-stroke cognitive impairment in convalescent elderly patients with first-episode acute ischemic stroke&quot; [Asian J. Psychiatry 84 (2023) 103583].</p>
+      <p class="card-journal">Asian J Psychiatr</p>
+      <p class="card-summary">更正 2023 年發表論文中的資料錯誤，不影響主要結論。</p>
+      <div class="card-tags"><span class="tag">中風後認知障礙</span></div>
+      <a class="card-link" href="https://pubmed.ncbi.nlm.nih.gov/43086098/" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    </div>
+
+  <div class="section-title">📊 主題分布</div>
+  <div class="topic-section">
+    <div class="topic-bar-row">
+      <span class="topic-name">生物標記</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:100%"></div>
+      </div>
+      <span class="topic-count">8</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">神經影像</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:87.5%"></div>
+      </div>
+      <span class="topic-count">7</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">腦小血管疾病</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:75%"></div>
+      </div>
+      <span class="topic-count">6</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">血管型失智症</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:62.5%"></div>
+      </div>
+      <span class="topic-count">5</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">中風後認知障礙</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:62.5%"></div>
+      </div>
+      <span class="topic-count">5</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">腦白質病變</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:50%"></div>
+      </div>
+      <span class="topic-count">4</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">神經發炎</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:50%"></div>
+      </div>
+      <span class="topic-count">4</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">預防策略</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:50%"></div>
+      </div>
+      <span class="topic-count">4</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">藥物治療</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:50%"></div>
+      </div>
+      <span class="topic-count">4</span>
+    </div>
+
+    <div class="topic-bar-row">
+      <span class="topic-name">心血管風險</span>
+      <div class="topic-bar-track">
+        <div class="topic-bar-fill" style="width:37.5%"></div>
+      </div>
+      <span class="topic-count">3</span>
+    </div></div>
+
+  <div class="section-title">🏷️ 關鍵字</div>
+  <div class="keywords-section"><span class="keyword-chip">血管型失智症</span> <span class="keyword-chip">腦小血管疾病</span> <span class="keyword-chip">中風後認知障礙</span> <span class="keyword-chip">混合型失智症</span> <span class="keyword-chip">生物標記</span> <span class="keyword-chip">神經影像</span> <span class="keyword-chip">神經發炎</span> <span class="keyword-chip">預防策略</span> <span class="keyword-chip">藥物治療</span> <span class="keyword-chip">睡眠</span></div>
+
+  <div class="footer">
+    <p>由 AI 自動生成 · 資料來源：PubMed · Europe PMC</p>
+    <div class="footer-links">
+      <a href="https://www.leepsyclinic.com/" target="_blank" rel="noopener noreferrer">🏥 李政洋身心診所首頁</a>
+      <a href="https://blog.leepsyclinic.com/" target="_blank" rel="noopener noreferrer">📬 訂閱電子報</a>
+      <a href="https://buymeacoffee.com/CYlee" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
+    </div>
+    <p style="margin-top:8px;font-size:.75rem">© 2026 Vascular Dementia Research Daily</p>
+  </div>
+</div>
+</body>
+</html>
